@@ -1,6 +1,6 @@
 using this rip as an example: {{#ev:youtube|oCzooeZgAuQ}}
 
-i was originally creating this as a user page on the ttgd wiki before realizing that i despise literally every aspect of fandom but yet i still prefer doing this in mediawiki than something like markdown or html so i'm doing it here. fuck you fandom)
+i was originally creating this as a user page on the ttgd wiki before realizing that i despise literally every aspect of fandom but yet i still prefer doing this in mediawiki than something like html and markdown doesn't support video embeds so i'm doing it here. fuck you fandom)
 
 
 *i drag the vocals or whatever sample i'm attempting to pitch into an fl project, along with the base song
